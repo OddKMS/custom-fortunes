@@ -1,0 +1,91 @@
+%
+"Yoda Conditions"
+
+Using
+if(constant == variable) instead of
+if(variable == constant),
+like if(4 == foo).
+
+Because it's like saying
+"if blue is the sky"
+or
+"if tall is the man".
+%
+"Pokémon Exception Handling"
+
+For when you just Gotta Catch 'Em All.
+
+try {
+}
+catch (Exception ex) {
+// Gotcha!
+}
+%
+"Egyptian Brackets"
+
+You know the style of brackets where the opening brace goes
+on the end of the current line, e.g. this?
+
+if (a == b) {
+printf("hello");
+}
+
+We used to refer to this style of brackets
+as "Egyptian brackets". Why?
+
+Compare the position of the brackets with the
+hands in an ancient Egyptian painting.
+
+(This style of brackets is used in Kernighan and Ritchie's book
+The C Programming Language, so it's known by many as K&R style.)
+%
+"Smug Report"
+
+A bug submitted by a user who thinks he knows a lot
+more about the system's design than he really does.
+
+Filled with irrelevant technical details and one or
+more suggestions (always wrong) about what he thinks
+is causing the problem and how we should fix it.
+
+Also related to:
+- Drug Report,
+(a report so utterly incomprehensible that
+whoever submitted it must have been smoking crack.),
+
+- Chug Report,
+(where the submitter is thought to have had one too many),
+
+- and Shrug Report
+(a bug report with no error message or repro steps
+and only a vague description of the problem.
+Usually contains the phrase "doesn't work.")
+%
+"A Duck"
+
+A feature added for no other reason than to draw management
+attention and be removed, thus avoiding unnecessary changes
+in other aspects of the product.
+
+This started as a piece of Interplay corporate lore.
+It was well known that producers (roughly equivalent to PMs)
+had to make a change to everything that was done.
+
+The assumption was that subconsciously they felt that
+if they didn't, they weren't adding value.
+
+The artist working on the queen animations for Battle Chess
+was aware of this tendency, and came up with an innovative solution.
+He did the animations for the queen the way that he felt would be best,
+with one addition: he gave the queen a pet duck.
+
+He animated this duck through all of the queen's animations,
+had it flapping around the corners.
+He also took great care to make sure that it never overlapped
+the "actual" animation.
+
+Eventually, it came time for the producer to review the animation
+set for the queen. The producer sat down and watched all of the animations.
+When they were done, he turned to the artist and said,
+"that looks great. Just one thing - get rid of the duck."
+%
