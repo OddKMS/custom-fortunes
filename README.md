@@ -1,6 +1,6 @@
 ## Custom Fortunes
 This repo contains files with custom sayings, idioms, quotes and the like
-for use with the Linux program `fortune`. 
+for use with the unix program `fortune`. 
 
 In order to install the custom fortunes found in this repository,
 simply clone it and run the setup-script.
