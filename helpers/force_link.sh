@@ -24,5 +24,8 @@ force_link() {
   if [ $? -eq 0 ]; then
     echo -e "Symlink created for $(basename $src) \ninto $dest"
     echo
+  else
+    echo -e "Symlink for $(basename $src) \ninto $dest failed."
+    echo
   fi
 }
