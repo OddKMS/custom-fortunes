@@ -5,6 +5,11 @@ for use with the unix program `fortune`.
 In order to install the custom fortunes found in this repository,
 simply clone it and run the setup-script.
 
+If everything works as it should, you can then call
+on your new fortunes base using `fortune fooName`:
+
+![The traitor's hand lies closer than you think](assets/cowsay_fortune.png)
+
 ## Contributing
 Adding to the repository is quite simple:
 Create a Pull Request with your fortune file.
