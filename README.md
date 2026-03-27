@@ -25,3 +25,10 @@ The file must be structured as such in order to be compatible:
 ```
 
 That's it!
+
+<p align="center">
+  <img src="assets/no_gen_ai_seal.png" 
+    alt="No Gen AI was used in this project"
+    width="300"
+    />
+</p>
